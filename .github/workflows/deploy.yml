@@ -34,6 +34,21 @@ jobs:
       - name: Build Astro
         run: pnpm run build
 
+      - name: Compilar CV (ES)
+        uses: xu-cheng/latex-action@v3
+        with:
+          working_directory: dist
+          root_file: cv-es.tex
+
+      - name: Compilar CV (EN)
+        uses: xu-cheng/latex-action@v3
+        with:
+          working_directory: dist
+          root_file: cv-en.tex
+
+      - name: Limpiar temporales de LaTeX
+        run: sudo rm -f dist/cv-{es,en}.{aux,log,out,fls,fdb_latexmk,tex}
+
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:

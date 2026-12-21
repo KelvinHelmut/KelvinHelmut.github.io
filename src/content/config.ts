@@ -57,6 +57,7 @@ const courseCollection = defineCollection({
         platform: z.string(),
         date: z.string(),
         link: z.string().optional(),
+        credentialId: z.string().optional(),
         image: image().optional(),
         locale: z.enum(['es', 'en']),
         order: z.number().optional(),

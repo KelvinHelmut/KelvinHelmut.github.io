@@ -1,0 +1,110 @@
+[
+    {
+        "label": {
+            "es": "Lenguajes/Frameworks/Bibliotecas",
+            "en": "Languages/Frameworks/Libraries"
+        },
+        "items": [
+            "Python",
+            "Django",
+            "DjangoRestFramework",
+            "PyTorch",
+            "Pandas",
+            "VirtualEnv",
+            "Javascript",
+            "ExtJs",
+            "Angular",
+            "React",
+            "Vue",
+            "Svelte",
+            "Java",
+            "SpringFramework",
+            "Hibernate",
+            "Thymeleaf",
+            "Gradle",
+            "Maven",
+            "PHP",
+            "Laravel",
+            "C#",
+            "Unity",
+            "C++",
+            "Bash",
+            "Octave",
+            "TypeScript",
+            "Dart",
+            "Flutter",
+            "Autolisp",
+            "Rust",
+            "Solidity"
+        ]
+    },
+    {
+        "label": {
+            "es": "Bases de datos",
+            "en": "Databases"
+        },
+        "items": [
+            "Postgresql",
+            "MySql",
+            "Ms SQL Server",
+            "MariaDB",
+            "MongoDB",
+            "Cassandra",
+            "SQLite"
+        ]
+    },
+    {
+        "label": {
+            "es": "Tecnologías web",
+            "en": "Web Technologies"
+        },
+        "items": [
+            "HTML",
+            "XHTML",
+            "CSS",
+            "XML",
+            "JSON",
+            "API REST",
+            "PWA",
+            "GMaps",
+            "Prestashop",
+            "Nginx",
+            "Apache",
+            "Tomcat",
+            "Gunicorn"
+        ]
+    },
+    {
+        "label": {
+            "es": "Sistemas operativos",
+            "en": "Operating Systems"
+        },
+        "items": [
+            "Archlinux",
+            "Debian",
+            "Ubuntu Server",
+            "Windows Server",
+            "Amazon Linux"
+        ]
+    },
+    {
+        "label": {
+            "es": "Otras Herramientas",
+            "en": "Other Tools"
+        },
+        "items": [
+            "Git",
+            "SVN",
+            "Docker",
+            "Kubernetes",
+            "GitLab CI/CD",
+            "AWS",
+            "Sentry",
+            "N8n",
+            "GNU/Linux",
+            "Cron",
+            "Supervisor",
+            "Sh"
+        ]
+    }
+]
