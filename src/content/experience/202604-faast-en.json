@@ -1,0 +1,24 @@
+{
+    "id": "faast-en",
+    "company": "Faast",
+    "role": "Full Stack Senior",
+    "period": "Mar 2026 — Apr 2026",
+    "location": "Santiago, CL",
+    "highlights": [
+        "Extended operations, financing, and automation workflows to generate PDFs from XML documents",
+        "Adapted Ordering and Client Portal microservices for multiple countries using localization strategies"
+    ],
+    "technologies": [
+        "Claude Code",
+        "C#",
+        ".NET",
+        "Postgresql",
+        "TypeScript",
+        "React"
+    ],
+    "locale": "en",
+    "order": 110,
+    "certificateUrl": "/documents/certificates/faast.pdf",
+    "contractType": "type.fulltime",
+    "workMode": "mode.remote"
+}
